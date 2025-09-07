@@ -23,7 +23,7 @@ The **Snapchat Streak Helper** extension simplifies the tedious task of manually
 ### Steps
 1. Clone or download this repository to your local machine:
    ```bash
-   git clone https://github.com/your-username/snapchat-streak-helper.git
+   git clone https://github.com/kartik2629/SnapSteakRestore-Automation-Tool-Browser-Extension.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable "Developer mode" using the toggle in the top-right corner.
@@ -114,19 +114,8 @@ This extension is intended for personal use to automate repetitive tasks on Snap
 
 ## Support
 
-For issues or questions, please open an issue on the [GitHub Issues page](https://github.com/your-username/snapchat-streak-helper/issues) or contact the maintainers.
+For issues or questions, please open an issue on the [GitHub Issues page](https://github.com/kartik2629/SnapSteakRestore-Automation-Tool-Browser-Extension/issues) or contact the maintainers.
 
 ---
 
 *Last updated: September 07, 2025*
-```
-
----
-
-### Notes
-- **Customization**: Replace `your-username` with your actual GitHub username and update the repository URL accordingly.
-- **License**: Add a `LICENSE` file if you intend to use the MIT License (or choose another license and update the link).
-- **Icons**: Mentioned in the required files section—ensure you include them or replace with your own.
-- **Date**: The last updated date is set to today (September 07, 2025) as per the system time.
-
-Save this as `README.md` in your project root directory, and it will render nicely on GitHub. Let me know if you'd like to adjust any sections!
