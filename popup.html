@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snapchat Streak Helper</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"></div> <!-- Placeholder for logo; replace with icon if needed -->
+      <h1>Snapchat Streak Helper</h1>
+    </header>
+
+    <form id="detailsForm">
+      <div class="input-group">
+        <label for="username">Your Snapchat Username</label>
+        <input type="text" id="username" required>
+      </div>
+
+      <div class="input-group">
+        <label for="email">Your Email Address</label>
+        <input type="email" id="email">
+      </div>
+
+      <div class="input-group">
+        <label for="phone">Your Phone Number</label>
+        <input type="text" id="phone">
+      </div>
+
+      <div class="input-group">
+        <label for="friends">Friends' Usernames</label>
+        <textarea id="friends" rows="3" required></textarea>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" class="btn primary">Start</button>
+        <button type="button" id="stopBtn" class="btn secondary">Stop</button>
+      </div>
+    </form>
+
+    <div class="status-panel">
+      <span id="statusText">Idle</span>
+      <span id="progressText"></span>
+    </div>
+
+    <footer>
+      Automatically fills and submits the Snapchat streak restoration form.
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
