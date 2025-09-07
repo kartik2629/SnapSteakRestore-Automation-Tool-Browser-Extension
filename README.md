@@ -1,0 +1,1 @@
+# SnapSteakRestore-Automation-Tool-Browser-Extension
