@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Snapchat Streak Helper",
-  "version": "2.0",
-  "description": "Automatically fills and submits Snapchat streak restoration forms for friends with a modern UI.",
+  "version": "3.0",
+  "description": "Automatically fills and submits Snapchat streak restoration forms with a modern UI.",
   "permissions": [
     "tabs",
     "storage",

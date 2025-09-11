@@ -1,53 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Snapchat Streak Helper</title>
-  <link rel="stylesheet" href="popup.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="popup.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="logo"></div> <!-- Placeholder for logo; replace with icon if needed -->
-      <h1>Snapchat Streak Helper</h1>
+    <header class="header">
+      <div class="logo">🔥</div>
+      <div class="title">
+        <h1>Snap Streak Helper</h1>
+        <p class="subtitle">Upload → Search → Select → Automate</p>
+      </div>
     </header>
 
-    <form id="detailsForm">
-      <div class="input-group">
+    <form id="detailsForm" class="form">
+      <div class="row">
         <label for="username">Your Snapchat Username</label>
-        <input type="text" id="username" required>
+        <input id="username" type="text" value="kartik26.in" required>
       </div>
 
-      <div class="input-group">
-        <label for="email">Your Email Address</label>
-        <input type="email" id="email">
+      <div class="row two">
+        <div class="col">
+          <label for="email">Email</label>
+          <input id="email" type="email" value="guptakartik851@gmail.com">
+        </div>
+        <div class="col">
+          <label for="phone">Phone</label>
+          <input id="phone" type="text" value="9179774453">
+        </div>
       </div>
 
-      <div class="input-group">
-        <label for="phone">Your Phone Number</label>
-        <input type="text" id="phone">
+      <div class="row">
+        <label>Upload Friends JSON</label>
+        <div class="file-row">
+          <div class="upload-box" id="uploadBox">
+            <span class="icon">📂</span>
+            <span id="uploadText">Choose or drop JSON</span>
+            <input id="friendFile" type="file" accept="application/json">
+          </div>
+          <button type="button" id="clearFileBtn" class="tiny-btn">✕</button>
+        </div>
       </div>
 
-      <div class="input-group">
-        <label for="friends">Friends' Usernames</label>
-        <textarea id="friends" rows="3" required></textarea>
+      <div class="row relative">
+        <label for="friendSearch">Search & select friends</label>
+        <input id="friendSearch" type="text" placeholder="Search..." autocomplete="off">
+        <div id="friendsList" class="friends-list hidden"></div>
+        <div id="selectedChips" class="chips"></div>
       </div>
 
-      <div class="button-group">
+      <div class="button-row">
         <button type="submit" class="btn primary">Start</button>
         <button type="button" id="stopBtn" class="btn secondary">Stop</button>
       </div>
     </form>
 
     <div class="status-panel">
-      <span id="statusText">Idle</span>
-      <span id="progressText"></span>
+      <div id="statusText" class="status">Idle</div>
+      <div id="progressText" class="progress"></div>
     </div>
 
-    <footer>
-      Automatically fills and submits the Snapchat streak restoration form.
+    <footer class="footer">
+      <small>Auto-fills and submits the Snapchat streak form.</small>
     </footer>
   </div>
 
